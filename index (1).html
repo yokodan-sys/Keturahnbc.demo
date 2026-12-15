@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>National Bureau of Concessions – Website concept</title>
+<style>
+:root{--bg:#f7f5f0;--card:#fff;--tx:#1d2b24;--mu:#5d6b63;--ac:#1c5a43;--ac2:#e6efe9;--hi:#c98a1b;--bd:#dcd8cc;--bad:#b3322f;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101914;--card:#18241d;--tx:#e8efe9;--mu:#98ac9f;--ac:#6fcf9f;--ac2:#1f3328;--hi:#e0a84a;--bd:#2b3d32;--bad:#ef7a7a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101914;--card:#18241d;--tx:#e8efe9;--mu:#98ac9f;--ac:#6fcf9f;--ac2:#1f3328;--hi:#e0a84a;--bd:#2b3d32;--bad:#ef7a7a;color-scheme:dark}
+html{scroll-padding-top:56px;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;margin:0}
+a{color:var(--ac)}
+.banner{background:var(--hi);color:#1d1a10;text-align:center;padding:6px 12px;font-size:.85rem}
+header.top{position:sticky;top:0;background:var(--card);border-bottom:1px solid var(--bd);display:flex;align-items:center;gap:6px;padding:8px 12px;overflow-x:auto;z-index:5}
+header.top b{font-family:Georgia,serif;color:var(--ac);margin-right:auto;white-space:nowrap}
+header.top a{text-decoration:none;color:var(--tx);padding:6px 10px;white-space:nowrap;border-radius:6px}
+header.top a:hover{background:var(--ac2)}
+.w{max-width:820px;margin:0 auto;padding:0 16px}
+.hero{padding:48px 0 36px;border-bottom:1px solid var(--bd)}
+.hero h1{font-size:clamp(1.9rem,6vw,2.8rem);max-width:640px}
+.hero p{max-width:560px;color:var(--mu);margin:14px 0 20px}
+section{padding:34px 0;border-bottom:1px solid var(--bd)}
+section h2{font-size:1.5rem;margin-bottom:12px}
+.btn,button{display:inline-block;background:var(--ac);color:#fff;border:0;border-radius:6px;padding:10px 16px;font:inherit;text-decoration:none;cursor:pointer;margin:6px 8px 0 0}
+body:not(.dk) .btn.g,.btn.g,button.g{background:var(--ac2);color:var(--ac)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.cols h3{font-size:1.1rem;margin-bottom:4px}
+.cols p{margin:0;color:var(--mu)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.chips button{margin:0;background:var(--card);color:var(--tx);border:1px solid var(--bd)}
+.chips button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+.map{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-bottom:12px}.map button{margin:0;padding:10px 4px;font-size:.78rem;background:var(--card);color:var(--mu);border:1px dashed var(--bd);border-radius:6px;min-height:54px}.map button.has{background:var(--ac2);color:var(--ac);border:1px solid var(--ac)}.map button.on{background:var(--ac);color:#fff;border:1px solid var(--ac)}
+.row{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--bd)}
+.row small{color:var(--mu)}
+label{display:block;margin:12px 0 4px;font-size:.9rem;color:var(--mu)}
+select,input,textarea{width:100%;font:inherit;color:var(--tx);background:var(--card);border:1px solid var(--bd);border-radius:6px;padding:9px}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+.ok{background:var(--ac2);border-left:4px solid var(--ac);padding:12px;margin-top:12px;border-radius:0 6px 6px 0}
+.err{color:var(--bad);margin-top:8px}
+.note{color:var(--mu);font-size:.88rem}
+.news article{padding:10px 0;border-bottom:1px solid var(--bd)}
+.news small{color:var(--mu)}
+footer{padding:26px 0;color:var(--mu);font-size:.9rem}
+.item{border-left:4px solid var(--hi);padding:6px 0 6px 12px;margin:14px 0}
+.item select{width:auto;margin-top:6px}
+</style>
+</head>
+<body>
+<div class="banner">Concept for discussion. Not an official NBC website. All names and news are fictional samples.</div>
+<header class="top"><b>NBC Liberia</b><a href="#about">What we do</a><a href="#counties">Counties</a><a href="#report">Report a concern</a><a href="#news">News</a><a href="#contact">Contact</a><a href="nbc-prototype.html">Staff system</a></header>
+
+<div id="site">
+<div class="w">
+<div class="hero">
+<h1>Concession agreements are only worth something when they are kept.</h1>
+<p>The National Bureau of Concessions monitors concession companies, listens to host communities, and reports on compliance across Liberia.</p>
+<a class="btn" href="#report">Report a concern</a><a class="btn g" href="#counties">Find your county</a>
+</div>
+
+<section id="about"><h2>What we do</h2>
+<div class="cols">
+<div><h3>Monitor</h3><p>County coordinators visit concession sites and check that agreements are followed.</p></div>
+<div><h3>Listen</h3><p>Communities can raise concerns directly, and coordinators follow up.</p></div>
+<div><h3>Report</h3><p>Findings are recorded and summarized each month and quarter.</p></div>
+</div></section>
+
+<section id="counties"><h2>Concessions by county</h2>
+<div class="map" id="map" role="group" aria-label="Schematic county map"></div><p class="note">Schematic map, not to scale. Counties with a solid outline have sample data.</p><div id="clist"></div>
+<p class="note">Sample data. A real version would show only information NBC approves for publication.</p></section>
+
+<section id="report"><h2>Report a concern</h2>
+<p>Tell us about a problem with a concession in your area. A county coordinator will review it.</p>
+<label for="fk">County</label><select id="fk"></select>
+<label for="fn">Concession or company (if you know)</label><input id="fn">
+<label for="ft">What happened?</label><textarea id="ft" rows="4"></textarea>
+<label for="fc">Phone or email (optional)</label><input id="fc">
+<button onclick="send()">Send concern</button>
+<div id="fm" aria-live="polite"></div>
+<p class="note">Demo only. Do not enter real personal details.</p></section>
+
+<section id="news" class="news"><h2>News</h2>
+<article><b>Coordinators begin county visits</b><br><small>Sample item, November 2026</small><div>Coordinators started a round of visits to concession sites in eight counties.</div></article>
+<article><b>Community forum on social agreements</b><br><small>Sample item, November 2026</small><div>Host communities met company representatives to review commitments.</div></article>
+<article><b>New way to send concerns</b><br><small>Sample item, December 2026</small><div>People can now report concerns online as well as in person.</div></article></section>
+
+<section id="contact"><h2>Contact</h2>
+<p>National Bureau of Concessions<br>Monrovia, Liberia<br>Phone and email: [to be added by NBC]</p></section>
+
+<footer>Concept prepared by Saywien Digital Agency. <a href="#staff">Staff inbox (demo)</a> · <a href="nbc-prototype.html">Open the staff system prototype</a></footer>
+</div></div>
+
+<div id="staff" hidden><div class="w">
+<section style="border:0"><h2>Staff inbox (demo)</h2>
+<p class="note">Concerns sent from the public form appear here. A real system would sit behind a staff login and feed the concession monitor.</p>
+<div id="inbox"></div>
+<a class="btn g" href="#about">Back to website</a></section></div></div>
+
+<script>
+var COUNTIES={"Bomi":[["Sample Quarry","Mining","Under review"]],"Bong":[["Sample Iron Ore Block","Mining","Under review"]],"Grand Bassa":[["Sample Rubber Estate","Agriculture","Compliant"]],"Grand Cape Mount":[["Sample Oil Palm Estate","Agriculture","Compliant"]],"Grand Gedeh":[["Sample Timber Block A","Forestry","Under review"]],"Lofa":[["Sample Rubber Farm","Agriculture","Compliant"]],"Nimba":[["Sample Gold Site","Mining","Non-compliant"]],"Sinoe":[["Sample Timber Block B","Forestry","Compliant"]],"Gbarpolu":[],"Margibi":[],"Montserrado":[],"Rivercess":[],"River Gee":[],"Grand Kru":[],"Maryland":[]};
+var TILE={"Grand Cape Mount":[1,1],"Gbarpolu":[2,1],"Lofa":[3,1],"Bomi":[1,2],"Bong":[3,2],"Nimba":[4,2],"Montserrado":[1,3],"Margibi":[2,3],"Grand Bassa":[3,3],"Rivercess":[4,3],"Grand Gedeh":[5,3],"Sinoe":[4,4],"River Gee":[5,4],"Grand Kru":[4,5],"Maryland":[5,5]};
+var KEYS=Object.keys(COUNTIES),sel=KEYS[0],C=[];
+try{C=JSON.parse(localStorage.getItem("nbc-site"))||[]}catch(e){C=[]}
+function save(){try{localStorage.setItem("nbc-site",JSON.stringify(C))}catch(e){}}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function chips(){document.getElementById("map").innerHTML=KEYS.map(function(k){var p=TILE[k];return'<button style="grid-column:'+p[0]+';grid-row:'+p[1]+'" class="'+(k===sel?"on ":"")+(COUNTIES[k].length?"has":"")+'" onclick="sel=\''+k+'\';chips()">'+k+'</button>'}).join("");
+document.getElementById("clist").innerHTML=(COUNTIES[sel].length?"":"<p>No sample concessions for this county.</p>")+COUNTIES[sel].map(function(c){return'<div class="row"><span><b>'+esc(c[0])+'</b><br><small>'+c[1]+'</small></span><span>'+c[2]+'</span></div>'}).join("")}
+document.getElementById("fk").innerHTML=KEYS.map(function(k){return"<option>"+k+"</option>"}).join("");
+function send(){var t=document.getElementById("ft").value.trim(),m=document.getElementById("fm");
+if(!t){m.innerHTML='<div class="err">Describe what happened before sending.</div>';return}
+var ref="CR-"+(1001+C.length);
+C.push({ref:ref,date:"2026-12-01",county:document.getElementById("fk").value,co:document.getElementById("fn").value.trim(),text:t,contact:document.getElementById("fc").value.trim(),status:"New"});save();
+document.getElementById("ft").value="";document.getElementById("fn").value="";document.getElementById("fc").value="";
+m.innerHTML='<div class="ok"><b>Concern received.</b> Your reference is '+ref+'. A county coordinator will review it.</div>';inbox()}
+function setSt(i,v){C[i].status=v;save()}
+function inbox(){var e=document.getElementById("inbox");
+e.innerHTML=C.length?C.map(function(c,i){return'<div class="item"><b>'+c.ref+'</b> · '+esc(c.county)+(c.co?' · '+esc(c.co):'')+'<div>'+esc(c.text)+'</div>'+(c.contact?'<small>Contact: '+esc(c.contact)+'</small><br>':'')+'<select aria-label="Status for '+c.ref+'" onchange="setSt('+i+',this.value)">'+["New","Reviewing","Resolved"].map(function(s){return"<option"+(s===c.status?" selected":"")+">"+s+"</option>"}).join("")+'</select></div>'}).join(""):'<p>No concerns yet. Send one from the Report a concern form.</p>'}
+function route(){var s=location.hash==="#staff";document.getElementById("site").hidden=s;document.getElementById("staff").hidden=!s;if(s){inbox();window.scrollTo(0,0)}}
+window.onhashchange=route;chips();inbox();route();
+</script>
+</body>
+</html>
